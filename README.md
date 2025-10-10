@@ -4,13 +4,6 @@
   It helps buyers and sellers make informed, data-driven decisions in the automotive resale market.
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.9-blue?logo=python">
-  <img src="https://img.shields.io/badge/Streamlit-Web%20App-red?logo=streamlit">
-  <img src="https://img.shields.io/badge/Scikit--Learn-ML%20Model-orange?logo=scikitlearn">
-  <img src="https://img.shields.io/badge/Pandas-Data%20Processing-yellow?logo=pandas">
-</p>
-
 ---
 
 ## ⚙️ Features
